@@ -1,0 +1,24 @@
+{
+  "viewport": {
+    "width": 1366,
+    "height": 768
+  },
+  "mainRect": {
+    "left": 179.1999969482422,
+    "top": 51.20000076293945,
+    "width": 1186.800048828125,
+    "height": 716.7999877929688,
+    "bottom": 767.9999885559082
+  },
+  "mainScrollHeight": 2463,
+  "mainClientHeight": 896,
+  "maxScrollTop": 1567,
+  "scale": 0.7997658079625293,
+  "rootScrollWidth": 1708,
+  "visibleText": "Salapex\nDashboard\nCalendar\nTimeline\nWallets\nDebts\nInvestments\nAllocations\nReports\nInsights\nSettings\nMY DASHBOARDS\nSari-Sari Store\nHealthy\n2 min ago\nFood Stall\nWatch\n1 hr ago\nOnline Shop\nHealthy\nToday\nFreelance Work\nNeeds attention\nYesterday\nAdd New Dashboard\nAll data synced\nLast checked 10:32 AM\nJuan's Sari-Sari Store\nSynced just now\n|\nLast synced: 10:32 AM\nExport\nPHP\nAdd Income\n5\nJD\nJuan Dela Cruz\nSmall Business\nCASHFLOW HEALTH\nHealthy\nIncome exceeds expenses by 54%\nWhy is this healthy?\nNet Earnings (This Month)\n₱42,680\n.00\nMay 1-23\n+18.6%\nvs Apr 2025\nHealthy\n40%+ gap\nWarning\n10-39%\nCritical\n<10%\nNet earnings trend\nThis Month\nMay 17\nMay 18\nMay 19\nMay 20\nMay 21\nMay 22\nMay 23\n0K\n20K\n40K\n60K\n",
+  "scrollPositions": [
+    0,
+    896,
+    1567
+  ]
+}
